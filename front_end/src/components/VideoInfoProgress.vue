@@ -26,7 +26,7 @@ const i18nMessages = {
         title: 'Video information download progress',
     } },
     es: { local: {
-        title: 'Progreso de descarga de los datos de las repeticiones',
+        title: 'Progreso de descarga de los datos de los vídeos',
     } },
 };
 const { t } = useI18n({ messages: i18nMessages });
