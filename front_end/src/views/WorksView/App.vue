@@ -87,7 +87,7 @@ const i18nMessages = {
         refresh: 'Actualizar',
         loading: 'Cargando',
         submitDone: 'Enviado',
-        normalHint: 'Tu creación está en la cola de revisión; búscala en tu perfil',
+        normalHint: 'Tu obra está en la cola de revisión; búscala en tu perfil',
         degradedHint: 'La entrega se ha conservado; un moderador completará el título y verificará la cuenta externa',
         dailyFeedRemaining: 'Entradas restantes hoy',
     } },
