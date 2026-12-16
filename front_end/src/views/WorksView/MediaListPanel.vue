@@ -387,10 +387,10 @@ const i18nMessages = {
         otherLanguage: 'Otros',
         apply: 'Filtrar',
         clear: 'Limpiar',
-        loadFailed: 'No se pudieron cargar las creaciones. Se conservan las ya cargadas.',
+        loadFailed: 'No se pudieron cargar las obras. Se conservan las ya cargadas.',
         retry: 'Reintentar',
         loadMore: 'Cargar más',
-        end: 'Todas las creaciones cargadas',
+        end: 'Todas las obras cargadas',
     } },
 };
 const { t, locale } = useI18n({ messages: i18nMessages });
